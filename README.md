@@ -31,16 +31,16 @@
 
 ### 下载文件
 
-分为 M5（62 × 105 mm · 5 孔）与 M6（80 × 126 mm · 6 孔等距）两种规格。直接印刷选 PDF，需要双击修改文字选 Word；如果不习惯逐个打开预览页下载，也可以前往 [Releases 页面](https://github.com/maikaojai/2027-m5-m6-planner-diy/releases/tag/v1.0) 获取按尺寸打包的 ZIP 合集。
+分为 M5（62 × 105 mm · 5 孔）与 M6（80 × 126 mm · 6 孔等距）两种规格。直接印刷选 PDF，需要双击修改文字选 Word；也可前往 [Releases 页面](https://github.com/maikaojai/2027-m5-m6-planner-diy/releases/tag/v1.0) 直接下载按尺寸打包好的 ZIP 合集。
 
 <br />
 
-| 规格与分册 | 直打矢量版（PDF） | 可编辑版（Word） | 规格说明 |
+| 分册 | 直打矢量版 | 可编辑版 | 纸张与方向 |
 | :--- | :--- | :--- | :--- |
-| **M5 · Vol.1 基础合集** | [下载 PDF（2.1 MB）](./M5_62x105mm/Vol1_基础合集/2027_M5手帐DIY直接打印矢量版_MaikaoJAI.pdf) | [下载 Word（6.2 MB）](./M5_62x105mm/Vol1_基础合集/2027_M5手帐DIY打印模板合集_MaikaoJAI.docx) | 10 页 · P8 为 A4 横向，其余竖版 |
-| **M5 · Vol.2 扩展合集** | [下载 PDF（9.0 MB）](./M5_62x105mm/Vol2_进阶扩展包/2027_M5手帐DIY扩展包Vol2_直接打印矢量版_MaikaoJAI.pdf) | [下载 Word（11.1 MB）](./M5_62x105mm/Vol2_进阶扩展包/2027_M5手帐DIY扩展包Vol2_可编辑Word版_MaikaoJAI.docx) | 12 页 · P10–11 为 A4 横向，其余竖版 |
-| **M6 · Vol.1 基础合集** | [下载 PDF（2.1 MB）](./M6_80x126mm/Vol1_基础合集/2027_M6手帐DIY直接打印矢量版_MaikaoJAI.pdf) | [下载 Word（5.1 MB）](./M6_80x126mm/Vol1_基础合集/2027_M6手帐DIY打印模板合集_MaikaoJAI.docx) | 12 页 · 全套 A4 竖版 |
-| **M6 · Vol.2 扩展合集** | [下载 PDF（8.9 MB）](./M6_80x126mm/Vol2_进阶扩展包/2027_M6手帐DIY扩展包Vol2_直接打印矢量版_MaikaoJAI.pdf) | [下载 Word（14.4 MB）](./M6_80x126mm/Vol2_进阶扩展包/2027_M6手帐DIY扩展包Vol2_可编辑Word版_MaikaoJAI.docx) | 14 页 · 全套 A4 竖版 |
+| **M5&nbsp;·&nbsp;Vol.1&nbsp;基础** | [PDF（2.1&nbsp;MB）](./M5_62x105mm/Vol1_基础合集/2027_M5手帐DIY直接打印矢量版_MaikaoJAI.pdf) | [Word（6.2&nbsp;MB）](./M5_62x105mm/Vol1_基础合集/2027_M5手帐DIY打印模板合集_MaikaoJAI.docx) | 10 页 · P8 横向，其余竖版 |
+| **M5&nbsp;·&nbsp;Vol.2&nbsp;扩展** | [PDF（9.0&nbsp;MB）](./M5_62x105mm/Vol2_进阶扩展包/2027_M5手帐DIY扩展包Vol2_直接打印矢量版_MaikaoJAI.pdf) | [Word（11.1&nbsp;MB）](./M5_62x105mm/Vol2_进阶扩展包/2027_M5手帐DIY扩展包Vol2_可编辑Word版_MaikaoJAI.docx) | 12 页 · P10–11 横向，其余竖版 |
+| **M6&nbsp;·&nbsp;Vol.1&nbsp;基础** | [PDF（2.1&nbsp;MB）](./M6_80x126mm/Vol1_基础合集/2027_M6手帐DIY直接打印矢量版_MaikaoJAI.pdf) | [Word（5.1&nbsp;MB）](./M6_80x126mm/Vol1_基础合集/2027_M6手帐DIY打印模板合集_MaikaoJAI.docx) | 12 页 · 全套 A4 竖版 |
+| **M6&nbsp;·&nbsp;Vol.2&nbsp;扩展** | [PDF（8.9&nbsp;MB）](./M6_80x126mm/Vol2_进阶扩展包/2027_M6手帐DIY扩展包Vol2_直接打印矢量版_MaikaoJAI.pdf) | [Word（14.4&nbsp;MB）](./M6_80x126mm/Vol2_进阶扩展包/2027_M6手帐DIY扩展包Vol2_可编辑Word版_MaikaoJAI.docx) | 14 页 · 全套 A4 竖版 |
 
 <br />
 
@@ -75,16 +75,16 @@
 
 ### 打印与折法
 
-打印前只需注意三件事：
+打印前只需留意三点：
 
-1. **缩放务必选「100% / 实际大小」**：不要勾选“适应页面”或“缩小”，否则 19mm 标准孔距会缩偏。第一页右下角附有 50mm 检校尺，打出来可用直尺复核。
-2. **区分双面与单面**：大折页（Vol.1 的 P2–P7，Vol.2 的 P2–P9）选「双面打印 · 长边翻转」，建议用 70–80g 普通纸；卡片、扉页、小信封与贴纸选「单面打印」，可用 120–160g 卡纸或牛皮纸。
-3. **黑白打印同样清晰**：全部网格、细线与洗标均采用纯黑矢量输出，家用黑白打印机直打即可。
+1. **缩放选「100% / 实际大小」** — 勿勾选“适应页面”或“缩小”，以免 19mm 标准孔距缩偏。第一页右下角配有 50mm 检校尺，打出来可用直尺复核。
+2. **区分双面与单面** — 大折页（Vol.1 的 P2–P7，Vol.2 的 P2–P9）选「双面打印 · 长边翻转」，建议 70–80g 普通纸；卡片、扉页、小信封与贴纸选「单面打印」，建议 120–160g 卡纸或牛皮纸。
+3. **黑白打印同样清晰** — 网格、细线与图标均按纯黑矢量输出，家用黑白打印机直打即可。
 
 <br />
 
 <details>
-<summary>展开查看：4 步免拆环折页图口诀 &amp; 逐页内容索引</summary>
+<summary>展开查看：4 步免拆环折页方法 &amp; 逐页内容索引</summary>
 
 <br />
 
@@ -131,16 +131,12 @@
 
 所用地图、历史画作与字体均来自官方公开服务、公有领域馆藏及开源字体项目：
 
-<br />
-
-| 类型 | 来源与协议 | 使用边界 |
-| :--- | :--- | :--- |
-| 标准地图 | 自然资源部标准地图服务原图（审图号 GS(2016)2893号、GS(2016)2948号） | 保持边界、南海诸岛与审图号完整；勿涂改边界，勿用于商业售卖 |
-| 东方古画 | 明·胡正言《十竹斋书画谱 / 笺谱》，荷兰国立博物馆 Rijksmuseum（CC0） | 公有领域馆藏，可自由打印拼贴 |
-| 博物星图 | Redouté《玫瑰图谱》(1817)、Haeckel《自然界的艺术形态》(1904)、Jamieson《北天星图》(1822) | 百年以上 Public Domain 馆藏扫描并去边精修 |
-| PDF 字体 | Noto Sans SC、Inter、EB Garamond、JetBrains Mono、Noto Sans Symbols | 全部采用 SIL OFL 1.1 开源字体；Word 版不嵌字库 |
-| 百科数独 | 回溯算法生成的唯一解数独 + ISO 3758 / GB/T 8685 洗标、茶咖与急救常识 | 急救与洗标作日常速查参考；洗标勿作商品吊牌商用 |
-| 整理与分享 | 个人折页思路整理 + AI 协同排版，[CC BY-NC-SA 4.0](./LICENSE) | 免费用于打印自用、改写及非商业分享 |
+- **标准地图**：中国地图（审图号 GS(2016)2893号）与世界地图（审图号 GS(2016)2948号）均取自自然资源部标准地图服务；打印裁剪请保持边界、南海诸岛与审图号完整，勿涂改或用于商业售卖。
+- **东方古画**：《十竹斋书画谱 / 笺谱》（明·胡正言）取自荷兰国立博物馆 Rijksmuseum（CC0 公有领域）。
+- **博物星图**：Pierre-Joseph Redouté《玫瑰图谱》(1817)、Ernst Haeckel《自然界的艺术形态》(1904)、Alexander Jamieson《北天星图》(1822)，均为百年以上 Public Domain 馆藏扫描去边。
+- **PDF 字体**：Noto Sans SC、Inter、EB Garamond、JetBrains Mono、Noto Sans Symbols（均为 SIL OFL 1.1 开源字体）；Word 版调用本机系统字体，未嵌入字库。
+- **百科与数独**：分级数独由回溯算法生成并验证唯一解；洗标参考 ISO 3758 / GB/T 8685（仅供日常速查，勿作商品吊牌商用），急救条目仅作常规科普。
+- **使用许可**：排版与脚本按 [CC BY-NC-SA 4.0](./LICENSE) 公开，欢迎打印自用、修改与非商业分享。
 
 <br />
 <br />

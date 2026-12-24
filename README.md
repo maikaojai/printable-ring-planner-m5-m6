@@ -4,9 +4,11 @@
 
 <br />
 
-<h1>2027 M5 &amp; M6 活页手帐自打模板集<br /><sub>Printable Ring Planner Inserts · Micro 5 (62×105mm) &amp; Mini 6 (80×126mm)</sub></h1>
+<h1>2027 M5 &amp; M6 活页手帐自打模板集</h1>
 
 <p>一张普通 A4 纸，三两刀裁剪，不用拆环也能在口袋手帐里摊开一整幅地图与一整年。</p>
+
+<p><sub>Printable Ring Planner Inserts &nbsp;·&nbsp; Micro 5 (62×105mm) &amp; Mini 6 (80×126mm)</sub></p>
 
 <p>
   <a href="#下载文件">下载文件</a> &nbsp;&nbsp;·&nbsp;&nbsp;

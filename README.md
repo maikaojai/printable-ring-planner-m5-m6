@@ -1,6 +1,12 @@
 <div align="center">
 
-<img src="./assets/hero-banner.png" alt="2027 M5 & M6 活页手帐 A4 自打折叠模板集" width="100%" />
+<img src="./assets/hero-banner.png" alt="2027 M5 Micro 5 & M6 Mini 6 A4 Printable Ring Planner Inserts Templates" width="100%" />
+
+<br />
+
+<h1>2027 M5 &amp; M6 活页手帐自打模板集<br /><sub>Printable Ring Planner Inserts · Micro 5 (62×105mm) &amp; Mini 6 (80×126mm)</sub></h1>
+
+<p>一张普通 A4 纸，三两刀裁剪，不用拆环也能在口袋手帐里摊开一整幅地图与一整年。</p>
 
 <p>
   <a href="#下载文件">下载文件</a> &nbsp;&nbsp;·&nbsp;&nbsp;
@@ -8,6 +14,8 @@
   <a href="#打印与折法">打印与折法</a> &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#素材出处">素材出处</a>
 </p>
+
+<br />
 
 </div>
 
@@ -19,7 +27,7 @@
 
 最早只是折腾自己的 M5 随身本：在 Keynote 里试着把中国地图和常用小表排在一张 A4 纸上，算好虚线折痕和切角，让折页带着顶层封页，风琴收折后又刚好避开 5 孔活页环。
 
-后来打算发到小红书上和同好分享，就借助 AI 一起把原本偏糊的截图重构成了纯矢量 PDF 与可编辑 Word，陆续补齐了 2027 年历、世界地图、生活速查、分级数独、随身卡片与公版博物画作，并延伸出了 M6（Mini 6）规格。
+后来打算发到小红书上和同好分享，就借助 AI 一起把原本偏糊的截图重构成了纯矢量 PDF 与可编辑 Word，陆续补齐了 2027 年历、世界地图、生活速查、分级数独、随身卡片与公版博物画作，并延伸出了 M6（Mini 6 / Pocket）规格。
 
 整套模板由个人折页习惯、AI 协同排版与生成，以及公开地图、公有领域馆藏和开源字体共同构成。成品内页未留署名或水印，需要的部分可自取打印，也可以在 Word 里按个人习惯自由改写。
 
@@ -31,7 +39,7 @@
 
 ### 下载文件
 
-分为 M5（62 × 105 mm · 5 孔）与 M6（80 × 126 mm · 6 孔等距）两种规格。直接印刷选 PDF，需要双击修改文字选 Word；也可前往 [Releases 页面](https://github.com/maikaojai/2027-m5-m6-planner-diy/releases/tag/v1.0) 直接下载按尺寸打包好的 ZIP 合集。
+分为 M5（62 × 105 mm · 5 孔等距 19mm）与 M6（80 × 126 mm · 6 孔等距 19mm）两种规格，适配常见 Micro 5 / Mini 6 / Pocket（如 Filofax、Plotter、Ashford 等）活页手帐。直接印刷选 PDF，需要双击修改文字选 Word；也可前往 [Releases 页面](https://github.com/maikaojai/printable-ring-planner-m5-m6/releases/tag/v1.0) 直接下载按尺寸打包好的 ZIP 合集。
 
 <br />
 
@@ -52,17 +60,17 @@
 
 <div align="center">
 
-<img src="./assets/preview-vol1.png" alt="Vol.1 内页预览" width="100%" />
+<img src="./assets/preview-vol1.png" alt="Vol.1 基础合集：2027 全年年历、中国标准地图、离线急救、随身卡片组" width="100%" />
 <p><sub>Vol.1 基础合集 — 2027 全年年历、中国标准地图、离线生活急救与 0° 正立卡片组</sub></p>
 
 <br />
 
-<img src="./assets/preview-vol2-fold.png" alt="Vol.2 大折页预览" width="100%" />
+<img src="./assets/preview-vol2-fold.png" alt="Vol.2 大折页：标准世界地图与时差、365天习惯打卡、ISO 3758 洗标生活百科、唯一解数独" width="100%" />
 <p><sub>Vol.2 大折页 — 标准世界地图与时差、365 天习惯矩阵、生活冷门百科与分级数独</sub></p>
 
 <br />
 
-<img src="./assets/preview-vol2-cards.png" alt="Vol.2 卡片与公版博物预览" width="100%" />
+<img src="./assets/preview-vol2-cards.png" alt="Vol.2 卡片与公版画作：存折记录卡、十竹斋墨竹花笺、雷杜德玫瑰、海克尔博物版画、1822北天星图与复古邮票拼贴" width="100%" />
 <p><sub>Vol.2 卡片与画笺 — 存折系记录卡、《十竹斋》墨竹花笺、博物版画星图与拼贴邮票页</sub></p>
 
 </div>
@@ -88,13 +96,13 @@
 
 <br />
 
-**M5（62 × 105 mm · 5 孔，全等距 19mm）**
+**M5（62 × 105 mm · 5 孔，全等距 19mm，兼容 Micro 5 活页本）**
 1. 沿右上实线剪去 105×62mm 空白角。
 2. 沿左上虚线折下 47mm 封页，趁纸面平整对齐 5 个圆点一次打孔。
 3. 将右半张沿中间竖虚线向后对折，使宽度收进左半张内侧、不挡活页孔。
 4. 沿 4 条横虚线按「山→谷→山→谷」风琴收折，装环即可整页摊平。
 
-**M6（80 × 126 mm · 6 孔，全等距 19mm）**
+**M6（80 × 126 mm · 6 孔，全等距 19mm，兼容 Mini 6 / Pocket 活页本）**
 1. 沿底部实线剪去 25mm 白边，再剪去右上 84×80mm 空白角。
 2. 沿左上虚线折下 64mm 封页，趁纸面平整对齐 6 个圆点一次打孔。
 3. 将右侧 84mm 沿竖虚线向后对折。
@@ -102,7 +110,7 @@
 
 <br />
 
-**Vol.1 基础合集内容**
+**Vol.1 基础合集内容（2027 Printable Year-at-a-Glance, China Map, Emergency & Envelope）**
 - P1 打印设置与折法说明（打印内页时可跳过）
 - P2–P3 2027 全年年历 + 节假日调休 + 二十四节气 + 背面 180° 封页
 - P4–P5 中国标准地图（审图号 GS(2016)2893号）
@@ -111,7 +119,7 @@
 - P9 (M5) / P10 (M6) DIY 单层打孔小信封 + 分类标签贴
 - P10 (M5) / P11–P12 (M6) 极简留白金句 & 扉页框架 8 张
 
-**Vol.2 扩展合集内容**
+**Vol.2 扩展合集内容（World Map, 365 Habit Tracker, Life Guide, Sudoku & Public-Domain Art）**
 - P2–P3 标准世界地图（审图号 GS(2016)2948号）+ 20 城时差、区号、插头电压 + 飞行足迹
 - P4–P5 365 天习惯打卡矩阵 + 月度并行表 + 背面项目甘特图
 - P6–P7 生活冷门百科（ISO 3758 矢量洗标、应季果蔬、手冲咖啡与六大茶类、烘焙换算、摩斯密码、北约拼读）

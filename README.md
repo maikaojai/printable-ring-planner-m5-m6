@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="./assets/hero-banner.png" alt="2027 M5 Micro 5 & M6 Mini 6 A4 Printable Ring Planner Inserts Templates" width="100%" />
+<p>
+  <strong>简体中文</strong> &nbsp;&nbsp;·&nbsp;&nbsp; <a href="./README.en.md">English</a>
+</p>
+
+<img src="./assets/zh/hero-banner.png" alt="2027 M5 Micro 5 & M6 Mini 6 A4 活页手帐自打模板集" width="100%" />
 
 <br />
 
@@ -62,18 +66,18 @@
 
 <div align="center">
 
-<img src="./assets/preview-vol1.png" alt="Vol.1 基础合集：2027 全年年历、中国标准地图、离线急救、随身卡片组" width="100%" />
-<p><sub>Vol.1 基础合集 — 2027 全年年历、中国标准地图、离线生活急救与 0° 正立卡片组</sub></p>
+<img src="./assets/zh/preview-vol1.png" alt="Vol.1 基础合集：2027 全年年历、中国标准地图、离线急救、DIY 打孔小信封" width="100%" />
+<p><sub>Vol.1 基础合集 — 2027 全年年历、中国标准地图、离线生活急救与 DIY 打孔小信封</sub></p>
 
 <br />
 
-<img src="./assets/preview-vol2-fold.png" alt="Vol.2 大折页：标准世界地图与时差、365天习惯打卡、ISO 3758 洗标生活百科、唯一解数独" width="100%" />
-<p><sub>Vol.2 大折页 — 标准世界地图与时差、365 天习惯矩阵、生活冷门百科与分级数独</sub></p>
+<img src="./assets/zh/preview-vol2-fold.png" alt="Vol.2 进阶大折页：标准世界地图与时差、365 天习惯打卡、ISO 3758 洗标生活百科、唯一解分级数独" width="100%" />
+<p><sub>Vol.2 进阶大折页 — 标准世界地图与时差、365 天习惯矩阵、生活冷门百科与分级数独</sub></p>
 
 <br />
 
-<img src="./assets/preview-vol2-cards.png" alt="Vol.2 卡片与公版画作：存折记录卡、十竹斋墨竹花笺、雷杜德玫瑰、海克尔博物版画、1822北天星图与复古邮票拼贴" width="100%" />
-<p><sub>Vol.2 卡片与画笺 — 存折系记录卡、《十竹斋》墨竹花笺、博物版画星图与拼贴邮票页</sub></p>
+<img src="./assets/zh/preview-vol2-cards.png" alt="Vol.2 随身卡片与公版画笺：存折记录卡、十竹斋墨竹花笺、雷杜德玫瑰、海克尔博物版画、1822 北天星图与复古邮票拼贴" width="100%" />
+<p><sub>Vol.2 随身卡片与画笺 — 存折系记录卡、《十竹斋》墨竹花笺、博物版画星图与拼贴邮票页</sub></p>
 
 </div>
 
@@ -85,6 +89,12 @@
 
 ### 打印与折法
 
+<div align="center">
+  <img src="./assets/zh/fold-guide.png" alt="4 步免拆环摊平折法示意图：剪去右上空白角、折封页打孔、右半张向后对折、沿横虚线风琴收折" width="100%" />
+</div>
+
+<br />
+
 打印前只需留意三点：
 
 1. **缩放选「100% / 实际大小」** — 勿勾选“适应页面”或“缩小”，以免 19mm 标准孔距缩偏。第一页右下角配有 50mm 检校尺，打出来可用直尺复核。
@@ -94,7 +104,7 @@
 <br />
 
 <details>
-<summary>展开查看：4 步免拆环折页方法 &amp; 逐页内容索引</summary>
+<summary>展开查看：M5 / M6 精确裁剪尺寸 &amp; 逐页内容索引</summary>
 
 <br />
 

@@ -1,9 +1,5 @@
 <div align="center">
 
-<p>
-  <a href="./README.md">简体中文</a> &nbsp;&nbsp;·&nbsp;&nbsp; <strong>English</strong>
-</p>
-
 <img src="./assets/en/hero-banner.png" alt="2027 Micro 5 & Mini 6 A4 Printable Ring Planner Inserts" width="100%" />
 
 <br />
@@ -18,7 +14,8 @@
   <a href="#downloads">Downloads</a> &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#spread-previews">Spread Previews</a> &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#printing--folding">Printing &amp; Folding</a> &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#sources--credits">Sources &amp; Credits</a>
+  <a href="#sources--credits">Sources &amp; Credits</a> &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="./README.md">简体中文</a>
 </p>
 
 <br />

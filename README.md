@@ -1,9 +1,5 @@
 <div align="center">
 
-<p>
-  <strong>简体中文</strong> &nbsp;&nbsp;·&nbsp;&nbsp; <a href="./README.en.md">English</a>
-</p>
-
 <img src="./assets/zh/hero-banner.png" alt="2027 M5 Micro 5 & M6 Mini 6 A4 活页手帐自打模板集" width="100%" />
 
 <br />
@@ -18,7 +14,8 @@
   <a href="#下载文件">下载文件</a> &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#内页预览">内页预览</a> &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#打印与折法">打印与折法</a> &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#素材出处">素材出处</a>
+  <a href="#素材出处">素材出处</a> &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="./README.en.md">English</a>
 </p>
 
 <br />
